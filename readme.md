@@ -1,19 +1,28 @@
 # Hi, I'm Ekta Joshi 👋  
 
-🎯 Aspiring Data Analyst with hands-on experience in  
-SQL | Power BI | Excel | Python  
+🎯 Data Analyst with hands-on experience in SQL | Power BI | Excel | Python  
 
-📊 I build data-driven dashboards, perform EDA, and turn raw data into insights.  
-💼 Background in Web Development, SEO & Content Writing — strong business understanding.
+📊 I build data-driven dashboards, perform EDA, and turn raw data into insights. 
 
----
+💼 5+ years of experience across Web Development, SEO, and Content Writing, enabling a solid business perspective and data-driven storytelling.
 
 ## 🔧 Skills
-- SQL (MySQL)
-- Power BI (DAX, Dashboards)
-- Excel (Pivot Tables, VLOOKUP, Power Query)
-- Python (Pandas, NumPy, Matplotlib)
-- Data Cleaning & EDA
+
+**Technical & Analytical Skills:**
+
+- SQL (Joins, CTEs, Window Functions) 
+
+- Power BI (DAX, Power Query, Data Modeling) 
+
+- Excel (Pivot Tables, Lookups, Dashboards) 
+
+- Python (Pandas, NumPy, Matplotlib, Seaborn) 
+
+- Data Cleaning, EDA, Data Transformation
+
+**Tools & Technologies:**
+MySQL | Power BI Desktop | Jupyter Notebook | Google Analytics | Search Console | GitHub | PHP | WordPress | C#/.NET | HTML | CSS | JavaScript
+
 
 ---
 
@@ -31,3 +40,4 @@ SQL | Power BI | Excel | Python
 - Email: ekta.joshi26@gmail.com
 
 ⭐ Open to Data Analyst opportunities
+
